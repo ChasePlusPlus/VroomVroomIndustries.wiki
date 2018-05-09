@@ -1,3 +1,3 @@
 Welcome to the VroomVroomIndustries wiki!
 
-[[ https://i.imgur.com/0NghbBr.gifv ]]
+[[ https://gph.is/2G0nvSB ]]
