@@ -1,3 +1,3 @@
 Welcome to the VroomVroomIndustries wiki!
 
-[[ https://giphy.com/gifs/lcEAQXV1fxHvYMh2yt/html5 ]]
+![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
